@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&display=swap');
+:root {
+    --background-color:#e3e5e4;
+    --border-color:#c3c7ca;
+    --text-color: #34444f;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: "Lato", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+.draggable-list {
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 0;
+  list-style-type: none;
+  
+}
+.draggable-list li{
+display: flex;
+flex: 1;
+background-color: #fff;
+}
+.draggable-list li:not(:last-child){
+    border-bottom: 1px solid var(--border-color);
+}
+.draggable-list .number{
+    background-color: var(--background-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;   
+    font-size: 28px;
+    
+}
+
+.draggable-list li.over .draggable{
+    background-color: #eaeaea;
+}
+
+.draggable-list .person-name{
+    margin: 0 20px 0 0;
+    
+}
+.draggable-list li.right .person-name{
+    color: #3AE374;
+}
+.draggable-list li.wrong .person-name{
+    color: #ff3838;
+}
+.draggable{
+    cursor: pointer;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 15px;
+    flex: 1;
+    background-color: #fff;
+    transition: background-color 0.2s ease;
+}
+.check-btn{
+    background-color: var(--background-color);
+    color:var(--text-color);
+    border: none;
+    font-size: 16px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.check-btn:active{
+    transform: scale(0.9);
+}
+.check-btn:focus{
+    outline: none;
+}
+
